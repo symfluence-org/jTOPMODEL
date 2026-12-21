@@ -14,7 +14,7 @@ implementation, and degrades to None rather than to "score everything".
 import pandas as pd
 import pytest
 
-from jtopmodel._symfluence_compat import InMemoryModelWorker
+from symfluence.core.calibration.workers.inmemory_worker import InMemoryModelWorker
 from jtopmodel.calibration.worker import _calibration_slice
 
 WARMUP = 365
